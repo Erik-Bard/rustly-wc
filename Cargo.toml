@@ -1,0 +1,15 @@
+[package]
+name = "rustly-wc"
+version = "0.1.0"
+edition = "2024"
+authors = ["Erik Bard"]
+license = "MIT"
+
+[dependencies]
+clap = { version = "4.5.50", features = ["derive"] }
+
+[profile.release]
+panic = "abort"
+codegen-units = 1 
+lto = true
+strip = true
